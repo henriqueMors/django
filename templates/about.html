@@ -1,13 +1,8 @@
-<!DOCTYPE html>
-{% load static %}
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About</title>
-    <link rel="stylesheet" href="{% static 'css/style.css' %}">
-</head>
-<body>
+{% extends 'layout.html' %}
+{% block title %}
+    About
+{% endblock %}
+{% block content %}
     <h2>About</h2>
     <p>Acesse a página <a href="{% url 'home' %}">Home</a></p>
     <hr>
@@ -16,5 +11,4 @@
             <li>{{ fruta }}</li>
         {% endfor %}
     </ol>
-</body>
-</html>
+{% endblock %}
