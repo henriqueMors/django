@@ -3,7 +3,22 @@
     Product List
 {% endblock %}
 {% block content %}
-    <h2>
-        Product List
-    </h2>
+    <section>
+        <h2>
+            Product List
+        </h2>
+        <% for product in products %>
+            <article>
+                <h3>
+                    {{product.name}}
+                </h3>
+                <h3>
+                    R${{product.price}}
+                </h3>
+                <h3>
+                    Estoque: {{product.stock}}
+                </h3>
+            </article>
+        <% {% endfor %} %>
+    <section>
 {% endblock %}
