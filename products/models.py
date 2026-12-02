@@ -8,6 +8,7 @@ class Product(models.Model):
     slug = models.SlugField(unique=True, blank=True)
     banner = models.ImageField(blank=True)
     created_at = models.DateTimeField(auto_now_add=True)
+    
     def save(self, *args, **kwargs):
         if not self.slug:
             self.slug = slugify(self.name)
