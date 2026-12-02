@@ -11,6 +11,7 @@
         {% for product in products %} 
             <article>
                 <h3>
+                    <a href="{% url 'page' slug=produc.slug %}">
                     {{product.name}}
                 </h3>
                 
