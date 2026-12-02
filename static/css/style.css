@@ -11,7 +11,7 @@ body {
     color: whitesmoke;
 }
 
-h2, p {
+h2, h3, p {
     text-align: center;
 }
 
@@ -36,4 +36,10 @@ main {
     min-height: calc(100vh - 5rem);   /* altura da tela menos a barra do nav */
     display: grid;
     place-content: center;
+}
+
+.banner {
+    display: black;
+    width: 100%;
+    max-width: 500px
 }

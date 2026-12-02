@@ -6,6 +6,7 @@ class Product(models.Model):
     price = models.DecimalField(max_digits=10, decimal_places=2)
     stock = models.PositiveIntegerField()
     slug = models.SlugField(unique=True, blank=True)
+    banner = models.ImageField(blank=True)
     created_at = models.DateTimeField(auto_now_add=True)
     def save(self, *args, **kwargs):
         if not self.slug:

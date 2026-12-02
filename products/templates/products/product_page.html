@@ -4,6 +4,11 @@
 {% endblock %}
 {% block content %}
     <section>
+        <img
+            class="banner"
+            src="{{product.banner.url}}"
+            alt="{{product.name}}"
+        />
         <h2>{{product.name}}</h2>
         <p>R${{product.price}}</p>
         <h3>Estoque:{{product.stock}}</h3>
