@@ -69,3 +69,18 @@ main {
     width: 125px;
 }
 
+.logout-form {
+    display: inline;
+}
+
+.logout-button {
+    background: none;
+    border: none;
+    color: #81DBB8;          /* mesma cor dos links do seu CSS */
+    font: inherit;           /* mesmo tamanho e fonte dos links */
+    cursor: pointer;
+}
+
+.logout-button:hover {
+    opacity: .85;
+}
