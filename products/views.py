@@ -11,3 +11,5 @@ def product_page(request, slug):
     product = Product.objects.get(slug=slug)
     return render(request, 'products/product_page.html', {'product':product})
 
+def product_new(request):
+    return render(request, 'products/product_new.html')

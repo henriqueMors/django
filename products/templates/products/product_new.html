@@ -1,0 +1,14 @@
+{% extends 'layout.html' %}
+
+{% block title %}Novo Produto{% endblock %}
+
+{% block content %}
+    <section>
+        <h2>Novo Produto</h2>
+    </section>
+    <form action="{% url 'products:new' %}" method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+        {{ form }}
+        <button class="form-submit">Salvar</button>
+    </form>
+{% endblock %}
